@@ -47,7 +47,7 @@ it is very straightforward, really.
 ##### you can:
 
 1. pass it CLI arguments, like `wordnum one hundred and sixty-seven`. in that case, it will return a single number and exit the program.
-2. simply running the program without passing any arguments will set it to a REPL mode. you can exit it with `CTRL+C` or `CTRL+D` whenever you want.
+2. simply running the program without passing any arguments will set it to a REPL mode. type "exit" or "quit" to leave, or just press `CTRL+C` or `CTRL+D` whenever you want.
 
 ### how big can it go?
 

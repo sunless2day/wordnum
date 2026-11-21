@@ -67,6 +67,10 @@ fn repl() -> io::Result<()> {
             continue;
         }
 
+        if matches!(line.trim().to_lowercase().as_str(), "exit" | "quit") {
+            break Ok(());
+        }
+
         run_line(&line);
     }
 }
