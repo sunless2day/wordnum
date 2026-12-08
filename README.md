@@ -4,7 +4,7 @@ a simple program that translates english enumeration to integers.
 
 ---
 
-### why???
+## why???
 
 so, a few friends ran a little competition. and I decided to participate because why not lol?
 
@@ -14,7 +14,7 @@ I am already working on the development of imi-lang (currently paused due to oth
 
 ---
 
-# Installation
+## Installation
 
 as always, just install/build it using [cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html).
 
@@ -38,13 +38,13 @@ it should work for most OSes, including Linux, Windows and Mac.
 
 ---
 
-# Usage
+## Usage
 
 it is very straightforward, really.
 
 ### `wordnum` has two modes.
 
-##### you can:
+you can:
 
 1. pass it CLI arguments, like `wordnum one hundred and sixty-seven`. in that case, it will return a single number and exit the program.
 2. simply running the program without passing any arguments will set it to a REPL mode. type "exit" or "quit" to leave, or just press `CTRL+C` or `CTRL+D` whenever you want.
@@ -63,24 +63,24 @@ no decimals though. `one hundred point two` re-prompts the user (or simply error
 
 ---
 
-# examples
+## examples
 
-```
+```text
 ❯ wordnum one hundred and sixty seven
 167
 ```
 
-```
+```text
 ❯ wordnum minus one million two hundred and fifty nine thousand six hundred and seventy four
 -1,259,674
 ```
 
-```
+```text
 ❯ wordnum negative eight
 -8
 ```
 
-```
+```text
 ❯ wordnum
 >>> five hundred
 500
@@ -94,7 +94,7 @@ no decimals though. `one hundred point two` re-prompts the user (or simply error
 
 even though the rules never asked for it, `wordnum` also handles bad input. I’d rather get an error than have `five thirteen` quietly turn into `18` (that would be very cursed).
 
-```
+```text
 ❯ wordnum
 >>> balls
 error: unknown word 'balls'
