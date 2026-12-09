@@ -16,7 +16,7 @@ I am already working on the development of imi-lang (currently paused due to oth
 
 ## Installation
 
-as always, just install/build it using [cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html).
+as always, just install/build it using [cargo](https://rustup.rs/).
 
 clone the repo:
 
